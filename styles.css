@@ -63,7 +63,7 @@ a:hover {
     flex-direction: row;
     gap: 0px 36px;
     margin: 36px;
-    align-items: flex-start;
+    /* align-items:center; */
 }
 
 #about-pic {
