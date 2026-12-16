@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kristi's Portfolio" />
+    <link href="./css/montserrat.css" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Stream: Customer Loan Payment Portal – Kristi Lin</title>
+    <link rel="icon" href="images/favicon.svg" />
+
+</head>
+
+<body>
+
+    <div id="header">
+        <a href="./index.html"> <img src="./images/logo.svg" alt="logo"> </a>
+        <div id="nav-links">
+            <a class="nav-link selected-nav" href="./index.html">Work</a>
+            <a class="nav-link" href="./about.html">About</a>
+            <a class="nav-link"
+                href="https://www.dropbox.com/scl/fi/nzyl4xry9hji2ipeuhkir/Kristi_Lin_resume.pdf?rlkey=d3jhzklwhlgura6fd09ca2447&st=oogczdbs&dl=0"
+                target="_blank">Resume</a>
+        </div>
+    </div>
+
+    <main class="project-body ease-in case-study">
+
+        <section class="project-paragraph">
+            <h2>Stream: Customer Loan Payment Portal</h2>
+
+            <h3>Overview</h3>
+            <p>I led the end-to-end design of Stream's customer payment portal, from research through launch and
+                post-launch iteration, to replace a third-party vendor. It now serves more than 63,000 borrowers.</p>
+
+            <dl class="cs-meta">
+                <div>
+                    <dt>Role</dt>
+                    <dd>Sole product designer</dd>
+                </div>
+                <div>
+                    <dt>Team</dt>
+                    <dd>1 PM, 4 developers, 2 QA, 1 scrum master</dd>
+                </div>
+                <div>
+                    <dt>Timeline</dt>
+                    <dd>2025 – 2026, launched Sept 2025</dd>
+                </div>
+                <div>
+                    <dt>Platform</dt>
+                    <dd>Responsive website</dd>
+                </div>
+            </dl>
+
+            <ul class="cs-stats">
+                <li><strong>63,000+</strong> borrowers</li>
+                <li><strong>1,000+</strong> logins a day, 58% on mobile</li>
+                <li><strong>130,000+</strong> self-service payments and autopay changes</li>
+                <li><strong>+1,300</strong> net autopay enrollments</li>
+            </ul>
+
+            <figure>
+                <img src="./images/stream/00-hero-thumbnail.png"
+                    alt="Stream portal sign-in on mobile and loan page on desktop" width="948" height="600">
+                <figcaption class="subcaption">One responsive site for desktop and mobile.</figcaption>
+            </figure>
+        </section>
+
+        <section class="project-paragraph">
+            <h2>Context</h2>
+            <ul>
+                <li>Stream Innovations is the lending side of Power Home Remodeling. It services the loans homeowners
+                    take out for Power projects.</li>
+                <li>Until 2025, borrowers paid online through a third-party vendor portal. Stream couldn't change it.
+                </li>
+                <li>About 82% of borrowers were already on autopay. Since most people were paying automatically, the
+                    portal didn't need to do everything. It just needed to make the common tasks easy.</li>
+            </ul>
+        </section>
+
+        <section class="project-paragraph">
+            <h2>Research</h2>
+            <p><strong>Vendor portal audit.</strong> I mapped the old portal's user flow and, with product, ranked MVP
+                priority on what borrowers came to do:</p>
+
+            <figure class="cs-wide">
+                <a href="./images/stream/01-site-map.png">
+                    <img src="./images/stream/01-site-map.png"
+                        alt="Original portal site map with existing, MVP and post-launch user tasks" width="3540"
+                        height="1947" loading="lazy">
+                </a>
+            </figure>
+
+            <p><strong>Support-call shadowing.</strong> I sat in on Stream's support calls to understand what
+                borrowers' current needs were:</p>
+            <ul>
+                <li>Verifying numbers and successful payment submission</li>
+                <li>Making their monthly payment by phone</li>
+                <li>Issues signing into the 3rd party portal: forgotten usernames, a stray space in the input, accounts
+                    never set up, co-borrowers using the primary borrower's login. Agents read usernames over the phone
+                    or reset passwords to a shared temporary one.</li>
+            </ul>
+        </section>
+
+        <section class="project-paragraph">
+            <h2>Constraints</h2>
+            <ul>
+                <li><strong>Database limits.</strong> Since clarity was the priority, I first designed a full breakdown
+                    of what borrowers owed right on the payment page. It was cut because the numbers came from a
+                    third-party database and weren't accurate while payments were still processing.</li>
+                <li><strong>Public-facing.</strong> Anyone with a Stream loan can sign in, so the portal had to be
+                    secure and accessible.</li>
+                <li><strong>No usability testing.</strong> We didn't test with borrowers before launch, so I relied on
+                    the audit, my call shadowing and stakeholder reviews.</li>
+                <li><strong>Shared design system.</strong> The portal is built on the company's shared design system, so
+                    system-wide changes like brand colors ended up outside the project's scope.</li>
+            </ul>
+        </section>
+
+        <section class="project-paragraph">
+            <h2>Key decisions</h2>
+
+            <h3>1. Making it clear what's owed and when</h3>
+            <ul>
+                <li>Paying inside or outside the billing window, or while past due, changes what's owed. I mapped user
+                    flows for every combination so each one shows the right amount, due date and status.</li>
+                <li>Pending and scheduled payments sit at the top of the loan page, since "Did my payment go through?"
+                    was one of the most common questions on support calls.</li>
+                <li>The loan card breaks the balance into principal, interest and late charges, the key numbers
+                    borrowers called to ask about.</li>
+                <li>If a borrower falls behind, a banner tells them how many days late they are and exactly how much
+                    they owe.</li>
+            </ul>
+
+            <figure class="cs-narrow">
+                <img src="./images/stream/02-loan-states.png"
+                    alt="Loan card states: past due, autopay scheduled, paid in full" width="982" height="1350"
+                    loading="lazy">
+                <figcaption class="subcaption">Loan card states: past due, autopay scheduled, paid in full.
+                </figcaption>
+            </figure>
+
+            <h3>2. Simplifying payments and encouraging autopay</h3>
+            <ul>
+                <li><strong>Pay Upcoming Bill.</strong> Outside the billing window, "Make a Payment" could only go
+                    toward principal, so borrowers had no way to pay their next bill early. After launch, I split it
+                    into two options:
+                    <ul>
+                        <li><strong>Pay Upcoming Bill</strong> is selected by default and filled in with the amount
+                            due. If someone enters less, a message tells them how much they'll still owe.</li>
+                        <li><strong>Make Extra Payment</strong> lowers the balance but doesn't count toward the upcoming
+                            bill.</li>
+                    </ul>
+                </li>
+                <li>A one-time payment takes three steps: choose the amount, choose the bank account, then review.</li>
+                <li>At launch, a "Use last payment method" toggle mirrored what support agents offered on the phone.
+                    Saved bank accounts, with last-used dates, came after.</li>
+                <li>After paying, a dialog asks if the borrower wants to set up automatic payments.</li>
+            </ul>
+
+            <!-- <figure class="cs-narrow">
+                <img src="./images/stream/03-pay-upcoming-bill.png"
+                    alt="Pay Upcoming Bill and Make Extra Payment options" width="806" height="1350" loading="lazy">
+                <figcaption class="subcaption">Pay Upcoming Bill is the default. Paying less shows what's still owed.
+                </figcaption>
+            </figure> -->
+
+            <figure class="cs-wide">
+                <a href="./images/stream/04-payment-flow-desktop.png">
+                    <img src="./images/stream/04-payment-flow-desktop.png"
+                        alt="One-time payment flow on desktop: amount, bank account, review" width="3826"
+                        height="1655" loading="lazy">
+                </a>
+                <figcaption class="subcaption">One-time payment: amount, bank account, review.</figcaption>
+            </figure>
+
+            <!-- <h3>3. Scoping the MVP to what the data could support</h3>
+            <ul>
+                <li>The database couldn't support every payment scenario at launch, so I scaled the flows back to what
+                    it could handle reliably and planned the rest for later.</li>
+                <li>Loan nicknames and address changes were left out of the MVP. Nicknames came later, and address
+                    changes still go through support.</li>
+                <li>After launch, we added two-factor sign-in, loan nicknames, contact info, paying an upcoming bill,
+                    payoff statements and saved bank accounts.</li>
+            </ul> -->
+
+            <h3>3. Signing in without a username or password</h3>
+            <ul>
+                <li>Borrowers find their account with their email or phone number plus the last 4 digits of their SSN.
+                    Leadership chose this to cut build time and drop password and account-creation tasks.</li>
+                <li>That took care of most of the login problems I heard on support calls, since there were no more
+                    usernames to forget or passwords to reset.</li>
+                <li>After launch, a one-time code by text or email was added as a second step.</li>
+                <li>I designed the flow mobile first, and 58% of logins now come from phones.</li>
+                <li>Edge cases designed: borrowers with several, one or no ways to receive a code, and too many failed
+                    attempts.</li>
+            </ul>
+
+            <figure>
+                <img src="./images/stream/05-sign-in-mobile.png"
+                    alt="Mobile sign-in: find account, request code, enter code" width="1389" height="990"
+                    loading="lazy">
+                <figcaption class="subcaption">Find the account, choose where to send the code, enter it.</figcaption>
+            </figure>
+
+            <h3>4. Letting borrowers update their own details</h3>
+            <ul>
+                <li>Borrowers can edit their phone number and email and verify their email themselves, instead of
+                    calling support.</li>
+                <li>Four rounds of design; final version presented to stakeholders in May 2026.</li>
+            </ul>
+
+            <figure class="cs-wide">
+                <a href="./images/stream/06-settings.png">
+                    <img src="./images/stream/06-settings.png"
+                        alt="Contact information settings with add-email and verification states" width="4116"
+                        height="1025" loading="lazy">
+                </a>
+                <figcaption class="subcaption">Borrowers add and verify their own email. Address changes still go
+                    through support.</figcaption>
+            </figure>
+
+            <h3>5. Auditing for accessibility</h3>
+            <ul>
+                <li>Led a WCAG AA audit: color contrast, buttons, nav, links, typography, form fields, keyboard and
+                    VoiceOver.</li>
+                <li>Found 18 color pairs below AA for normal text, including the brand teal on white (2.73:1). Also
+                    flagged borders under 3:1 and a toggle with no focus state.</li>
+                <li>Shipped: type and text-color fixes, keyboard navigation with a front-end engineer, and a payment
+                    history table rebuilt for small screens.</li>
+                <li>Tabled: I proposed darkening the brand teal to meet contrast, but it was deemed too expensive. The
+                    teal is part of the company-wide design system, so it couldn't be changed for this project alone.
+                    Fixes for non-text colors were set aside too.</li>
+            </ul>
+
+            <figure class="cs-narrow">
+                <img src="./images/stream/07-responsive-table.png"
+                    alt="Payment history table: MVP design vs. responsive redesign on mobile" width="1462"
+                    height="2052" loading="lazy">
+                <figcaption class="subcaption">MVP table vs. the redesign: frozen first column and horizontal scroll on
+                    small screens.</figcaption>
+            </figure>
+
+            <figure class="cs-wide">
+                <a href="./images/stream/08-accessibility-audit.png">
+                    <img src="./images/stream/08-accessibility-audit.png"
+                        alt="Accessibility audit markup: contrast failures, type scale and focus states" width="4900"
+                        height="1337" loading="lazy">
+                </a>
+                <figcaption class="subcaption">Audit markup: contrast failures, type scale and missing focus states.
+                </figcaption>
+            </figure>
+
+            <h3>7. Prototyping faster with AI</h3>
+            <ul>
+                <li>I used Claude to explore variations and build high-fidelity prototypes faster, which let me bring
+                    more options to reviews with product and engineering. This was utilized more after MVP to continue
+                    adding in quick feature improvements.</li>
+            </ul>
+        </section>
+
+        <section class="project-paragraph">
+            <h2>Outcomes</h2>
+            <p>These numbers cover January 1 to November 4, 2026, the portal's first full year, and are rounded.</p>
+
+            <div class="cs-table-scroll" role="region" aria-label="Outcomes" tabindex="0">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Measure</th>
+                            <th scope="col">2026</th>
+                            <th scope="col">Compared with 2025</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Borrowers using the portal</th>
+                            <td>63,000+</td>
+                            <td>Up from 17,700</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Logins</th>
+                            <td>330,000+</td>
+                            <td>+57% per day</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Logins on mobile</th>
+                            <td>58%</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Self-service payment actions</th>
+                            <td>130,000+</td>
+                            <td>+71% per day</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Autopay enrollment</th>
+                            <td>+1,300 net (8,000 added, 6,700 removed)</td>
+                            <td>—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <ul>
+                <li>Stream now tracks and manages borrower payments itself instead of going through a vendor.</li>
+                <li>Borrowers handle payments, autopay and contact updates without calling support.</li>
+            </ul>
+
+            <figure class="cs-quote">
+                <blockquote>
+                    <p>"I love having all of the information at a glance. Most loans are tortuous to pay extra on-line.
+                        But with you guys everything is on one page and easily understood!"</p>
+                </blockquote>
+                <figcaption>— Stream borrower, unprompted email to support, February 2026</figcaption>
+            </figure>
+        </section>
+
+        <section class="project-paragraph">
+            <h2>Reflection</h2>
+            <ul>
+                <li><strong>What worked.</strong> Scoping the MVP to what the data could support got the portal live on
+                    time, and the features we deferred became the next phases.</li>
+                <li><strong>What I'd change.</strong> I'd test with real borrowers before launch, even just five
+                    sessions, instead of relying only on call shadowing and stakeholder input.</li>
+                <li><strong>What's next.</strong> I'd want to understand why borrowers turn autopay off (6,700 removals
+                    this year) and design a pause option. I'd also track support calls by reason to see which features
+                    actually reduce them.</li>
+            </ul>
+        </section>
+
+        <a class="project-paragraph" href="./index.html"> &larr; Return Home</a>
+    </main>
+
+
+
+    <div id="footer">
+        <a href="https://www.linkedin.com/in/kristiflin/" target="_blank"><img src="./images/linkedin_icon.png"
+                alt="linkedIn link" style="width:25px;height:25px;"></a>
+        <a href="https://github.com/kristiflin" target="_blank"><img src="./images/github_icon.png" alt="github link"
+                style="width:25px;height:25px;"></a>
+        <a href="mailto:kfl29@cornell.edu" target="_blank"><img src="./images/email_icon.png"
+                alt="email address: kfl29@cornell.edu" style="width:25px;height:25px;"></a>
+    </div>
+
+</body>
+
+</html>
