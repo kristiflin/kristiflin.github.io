@@ -245,8 +245,15 @@ a:focus-visible, .cs-table-scroll:focus-visible {
     list-style: none;
 }
 
+.cs-meta dt {
+    font-weight: bold;
+    color: #EB6447;
+    margin-bottom: 4px;
+}
+
 .cs-meta dd {
     margin: 0;
+    line-height: 1.4;
 }
 
 .cs-stats strong {
@@ -275,6 +282,10 @@ a:focus-visible, .cs-table-scroll:focus-visible {
 .case-study .cs-quote {
     padding-left: 24px;
     border-left: 3px solid #EB6447;
+}
+
+.cs-quote figcaption {
+    margin-left: 40px;
 }
 
 /* Wide images break out of the 725px text column */
